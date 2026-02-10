@@ -1,0 +1,10 @@
+Module 1: Introduction to C Programming 15 hrs
+1.1 Introduction to C Programming – Uses of C in system software, embedded systems, and applications –
+Benefits and advantages of learning C programming language.
+1.2 Computer Fundamentals and Features of C – Block diagram of computer system and its components –
+Importance of C programming and features such as simplicity, portability, and efficiency.
+1.3 Writing and Executing Programs – General structure of a C program with header files, main function, and
+statements – Steps for creating, compiling, and executing programs.
+1.4 First Program and Tokens – First program in C with input and output – C tokens: keywords, identifiers,
+constants, operators, and rules for identifiers – Programs for addition, subtraction, multiplication, and
+division.
